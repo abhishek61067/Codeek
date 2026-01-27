@@ -12,25 +12,31 @@ export type Video = {
 export const videos: Video[] = [
   {
     id: "1",
-    title: "React Basics Tutorial",
+    title: "React Basic to Advanced Tutorial",
     category: "React",
     youtubeId: "dGcsHMXbSOA",
   },
   {
     id: "2",
-    title: "Next.js 14 App Router Deep Dive",
+    title: "Next.js 14 New Features",
     category: "Next.js",
     youtubeId: "mTz0GXj8NN0",
   },
   {
     id: "3",
-    title: "Modern Web Development Practices",
+    title: "Modern Web Development Playlists",
     category: "Web Development",
     youtubeId: "fZ2v6T4rPzY",
   },
   {
     id: "4",
-    title: "React Authentication & Authorization",
+    title: "React Authentication & Authorization-Full Course",
+    category: "React Authentication & Authorization",
+    youtubeId: "gbjqaiwjTZ8",
+  },
+  {
+    id: "4",
+    title: "Ecommerce Website with React Authentication & Authorization",
     category: "React Authentication & Authorization",
     youtubeId: "gbjqaiwjTZ8",
   },
